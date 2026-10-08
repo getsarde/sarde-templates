@@ -1,8 +1,8 @@
-# course-template
+# Course template
 
-A [Sarde](https://github.com/getsarde/sarde) site template for publishing course material: lessons, assignments, hands-on labs, and announcements. Clone it, replace the sample courses with your own, and build a static site you can host anywhere.
+A [Sarde](https://github.com/getsarde/sarde) site template for publishing course material: lessons, assignments, hands-on labs, and announcements. Create a site from it, replace the sample courses with your own, and build a static site you can host anywhere.
 
-**Live demo:** [getsarde.github.io/course-template](https://getsarde.github.io/course-template/)
+**Live demo:** [getsarde.github.io/sarde-templates](https://getsarde.github.io/sarde-templates/)
 
 ## What's included
 
@@ -21,10 +21,18 @@ The code samples show what Sarde's code blocks can do: file titles, a terminal f
 
 You need the `sarde` command. The [Getting Started guide](https://getsarde.github.io/sarde/docs/start-here/getting-started/) covers installing it with Homebrew, the install script, or `go install`.
 
-1. Clone the template:
+1. Create a site from the template (Sarde 1.5 or later):
 
    ```bash
-   git clone https://github.com/getsarde/course-template.git my-course
+   sarde new site my-course --template course
+   cd my-course
+   ```
+
+   The command downloads this folder from the `sarde-templates` repository, pinned to the tag that matches your Sarde version. To work from a clone instead, copy the folder out of the repository:
+
+   ```bash
+   git clone https://github.com/getsarde/sarde-templates.git
+   cp -r sarde-templates/course my-course
    cd my-course
    ```
 
@@ -56,7 +64,7 @@ The [Course Template guide](https://getsarde.github.io/sarde/docs/teaching/cours
 
 ## Publish on GitHub Pages
 
-`.github/workflows/deploy.yml` publishes the site to GitHub Pages on every push to `main`. In the repository, open **Settings > Pages** and set **Source** to **GitHub Actions**; until then the workflow fails. [Publish on GitHub Pages](https://getsarde.github.io/sarde/docs/teaching/course-template/#publish-on-github-pages) covers the details and other hosts.
+`.github/workflows/deploy.yml`, included in every site created from this template, publishes the site to GitHub Pages on every push to `main`. In the repository, open **Settings > Pages** and set **Source** to **GitHub Actions**; until then the workflow fails. [Publish on GitHub Pages](https://getsarde.github.io/sarde/docs/teaching/course-template/#publish-on-github-pages) covers the details and other hosts.
 
 ## License
 
