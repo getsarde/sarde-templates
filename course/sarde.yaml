@@ -2,6 +2,20 @@ site:
   title: "My College"
   description: "A course platform built with Sarde"
   url: "http://localhost:4727"
+  # A logo in the header, served from public/. One path, or light and dark variants.
+  # logo: /images/logo.svg
+  # logo:
+  #   light: /images/logo-light.svg
+  #   dark: /images/logo-dark.svg
+  # public/favicon.ico is the Sarde icon, a placeholder to replace with your
+  # own. A favicon.svg, favicon.ico or favicon.png in public/ is picked up
+  # without this setting. Set it to use another path.
+  # favicon: /favicon.ico
+
+# build:
+#   # Set when the site lives under a subfolder, for example /my-college/ on a
+#   # shared host. The GitHub Pages workflow sets it from the repository URL.
+#   base_path: /my-college/
 
 theme:
   name: "default"
@@ -13,6 +27,11 @@ theme:
 #   labs:
 #     sort: "order"
 
+markdown:
+  github_alerts: true
+  asides:
+    style: galaxy
+    
 header:
   links:
     - label: "Announcements"
@@ -64,6 +83,9 @@ plugins:
     - reading_progress
     - focus_mode
   config:
+    scroll_to_top:
+      show_progress_ring: true
+      show_tooltip: true
     announcements:
       items:
         - id: web-fundamentals-assignment-1
