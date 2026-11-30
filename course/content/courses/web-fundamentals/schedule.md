@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-Each week opens with a guiding question, followed by what to read, practice, and hand in. Replace the dates and items with your own course plan.
+Each week opens with a guiding question, followed by what to read, practice, and hand in. The [syllabus](/files/syllabus.pdf) has the grading policy. Replace the dates and items with your own course plan.
 
 :icon[book-open] Lesson · :icon[flask-conical] Lab · :icon[pencil] Assignment · :icon[users] In class
 

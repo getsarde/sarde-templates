@@ -10,6 +10,7 @@ A [Sarde](https://github.com/getsarde/sarde) site template for publishing course
 - **Labs** in `content/labs/`, grouped by course. Multi-step labs show a progress bar and prev/next links that stay inside the lab, and `hello-world` shows a lab that fits on one page.
 - **A site-wide announcements page** for news that affects every course, plus a sample banner (in `sarde.yaml`) that appears only on one course's lessons and labs.
 - **A homepage** with a hero and links to each course.
+- **Files and images:** the Build a Page assignment is a [page bundle](https://getsarde.github.io/sarde/docs/guides/images-and-assets/#page-bundles) with a rubric PDF, a starter zip, and a screenshot that Sarde turns into responsive WebP images. A site-wide syllabus in `public/files/` is linked from the course overview and schedule.
 - **Quick navigation:** press <kbd>Ctrl</kbd>+<kbd>/</kbd> (<kbd>Cmd</kbd>+<kbd>/</kbd> on Mac) to jump to a page by name, through the Telescope plugin enabled in `sarde.yaml`.
 - **Reading aids** for long lessons and labs: a scroll-to-top button, a reading progress bar with an estimated reading time, and focus mode (<kbd>Shift</kbd>+<kbd>F</kbd>), which hides the sidebar and table of contents.
 

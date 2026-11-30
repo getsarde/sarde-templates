@@ -13,6 +13,19 @@ Create a simple HTML page with a heading, paragraph, and an image. Replace this 
 - Include at least one image
 - Validate with the W3C validator
 
+## Files
+
+Grading follows the [rubric](rubric.pdf). The starter archive holds an `index.html` and a `styles.css` to build on.
+
+:::link-button[Download the starter files](href="starter.zip" icon="download" variant="secondary")
+:::
+
+A finished page looks something like this:
+
+![Example of a finished page with a heading, a paragraph, and an image](screenshot.png)
+
+These three files sit next to this page's `index.md`, which makes the page a [page bundle](https://getsarde.github.io/sarde/docs/guides/images-and-assets/#page-bundles): Sarde copies them with the page and turns the screenshot into responsive images. Link them by file name, as above.
+
 ## FAQ
 
 :::accordion

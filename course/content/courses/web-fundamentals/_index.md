@@ -13,5 +13,6 @@ This course covers the basics of HTML and CSS. Replace this content with your ow
 :::card[Course info](icon="user")
 - **Instructor:** Your Name, [you@example.edu](mailto:you@example.edu)
 - **Office hours:** Mondays 12:00 to 13:30 and Fridays 12:00 to 13:00, online
+- **Syllabus:** [download the PDF](/files/syllabus.pdf)
 - **Plan:** see the [schedule](/courses/web-fundamentals/schedule/) and the latest [announcements](/courses/web-fundamentals/announcements/)
 :::
