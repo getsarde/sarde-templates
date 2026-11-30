@@ -28,7 +28,6 @@ theme:
 #     sort: "order"
 
 markdown:
-  github_alerts: true
   asides:
     style: galaxy
     
