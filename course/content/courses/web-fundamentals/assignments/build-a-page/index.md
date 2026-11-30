@@ -17,7 +17,7 @@ Create a simple HTML page with a heading, paragraph, and an image. Replace this 
 
 Grading follows the [rubric](rubric.pdf). The starter archive holds an `index.html` and a `styles.css` to build on.
 
-:::link-button[Download the starter files](href="starter.zip" icon="download" variant="secondary")
+:::link-button[Download the starter files](href="starter.zip" icon="download" variant="primary")
 :::
 
 A finished page looks something like this:
